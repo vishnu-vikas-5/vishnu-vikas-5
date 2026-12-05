@@ -1,73 +1,56 @@
-# Vishnu Vikas R N
+<div align="center">
+  <h1>Hi, I'm Vishnu Vikas 🌊</h1>
+  <p><b>B.Tech Computer Science & Engineering (2028) | Backend & Full-Stack Developer</b></p>
+  <p><i>Building scalable backend architectures, minimalist interfaces, and peer-to-peer applications.</i></p>
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishnu-vikas/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Vishnu_Vikas/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:dvp.vishnuvikas@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vishnu-vikas-5)
+<p align="center">
+  <a href="https://linkedin.com/in/vishnu-vikas"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=06B6D4" alt="LinkedIn"></a>
+  <a href="https://github.com/vishnu-vikas-5"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=06B6D4" alt="GitHub"></a>
+  <a href="https://leetcode.com/u/Vishnu_Vikas/"><img src="https://img.shields.io/badge/LeetCode-0F172A?style=for-the-badge&logo=leetcode&logoColor=06B6D4" alt="LeetCode"></a>
+  <a href="mailto:dvp.vishnuvikas@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=06B6D4" alt="Email"></a>
+</p>
 
-Computer Science student and software engineer focused on building robust architectures and exploring emerging computational frameworks. I am passionate about translating complex algorithmic challenges into scalable, real-world solutions.
+---
 
-## Technical Focus
-- Software Engineering & Architecture
-- Data Structures and Algorithms
-- Artificial Intelligence and Machine Learning
-- Quantum Computing (QAOA, QUBO)
-- Distributed Systems
-- Embedded Systems and IoT
+<div align="center">
+  <h3>👨‍💻 At a Glance</h3>
+  <p>Computer Science student based in Chennai, seeking 12-week backend and full-stack internships for 2028. My core technical foundation spans Database Management Systems, Data Structures & Algorithms, Functional Programming, and Computer Networking.</p>
+</div>
 
-## Technical Arsenal
+---
 
-**Programming Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+<div align="center">
+  <h3>📊 Analytics</h3>
+</div>
+<p align="center">
+  <!-- Navy backgrounds (0F172A), Cyan titles (06B6D4), Blue accents (3B82F6), no borders -->
+  <img src="https://github-readme-stats.vercel.app/api?username=vishnu-vikas-5&show_icons=true&hide_border=true&bg_color=0F172A&title_color=06B6D4&text_color=818CF8&icon_color=06B6D4" alt="GitHub Stats" width="48%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu-vikas-5&layout=compact&hide_border=true&bg_color=0F172A&title_color=06B6D4&text_color=818CF8" alt="Top Languages" width="48%">
+</p>
 
-**AI & Data Science**  
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-3776AB?style=flat-square)
+---
 
-**Development & Tools**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+<div align="center">
+  <h3>🚀 Selected Work</h3>
+</div>
 
-**Emerging Technologies**  
-![Quantum Computing](https://img.shields.io/badge/Quantum_Computing-4B0082?style=flat-square)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CC00?style=flat-square&logo=apachehadoop&logoColor=black)
-![Java RMI](https://img.shields.io/badge/Java_RMI-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative_AI-00A67E?style=flat-square&logo=openai&logoColor=white)
+| Project | Architecture & Impact |
+| :--- | :--- |
+| **[WaveLink](https://github.com/vishnu-vikas-5/WaveLink)** | Peer-to-peer Wi-Fi file transfer application connecting Android and macOS environments. Designed with a zero-cloud architecture for seamless, high-speed data pipelines. |
+| **[EcoVest ESG Platform](https://github.com/vishnu-vikas-5/EcoVest)** | MERN full-stack application deployed on Render. Integrates machine learning (Python/Node.js) for corporate ESG scoring, sector averaging, and greenwashing detection. |
+| **[Groundwater Risk Analysis](https://github.com/vishnu-vikas-5/Groundwater-Analysis)** | Responsive web application for mapping environmental data and visualizing risk zones using interactive data structures and a custom dark-themed UI. |
 
-## Featured Projects
+---
 
-### [Quantum Portfolio Optimization](<!-- INSERT_REPO_URL_HERE -->)
-*Quantum Computing | QAOA | Python*
-- Engineered a financial portfolio optimization model mapping risk and return metrics.
-- Utilized Quantum Approximate Optimization Algorithm (QAOA) and formulated the problem as a Quadratic Unconstrained Binary Optimization (QUBO) model.
-
-### [AI-Powered Content Transformation Platform](<!-- INSERT_REPO_URL_HERE -->)
-*Generative AI | Multi-Agent Systems*
-- Developed an evidence-linked content intelligence platform driven by multi-agent architectures.
-- Automated the extraction and transformation of raw data into specialized, cross-functional communication formats.
-
-### [Wavelink](<!-- INSERT_REPO_URL_HERE -->)
-*macOS | Android | Peer-to-Peer Communication*
-- Built a zero-cloud, local Wi-Fi file transfer application.
-- Established high-speed, secure peer-to-peer data connections directly between macOS and Android environments without intermediate servers.
-
-### [Smart Medicine Reminder System](<!-- INSERT_REPO_URL_HERE -->)
-*Flutter | Firebase | ESP32 | IoT*
-- Integrated hardware sensors and a mobile interface to track and alert patients on medication schedules.
-- Synchronized ESP32 microcontrollers with a Flutter frontend via Firebase for real-time state management.
-
-## Analytics & Activity
-
-### Problem Solving
-[![LeetCode Stats](https://leetcard.jacoblin.codes/Vishnu_Vikas?theme=light&font=Arial&ext=heatmap)](https://leetcode.com/u/Vishnu_Vikas/)
-
-### GitHub Contributions
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vishnu-vikas-5&show_icons=true&theme=light&hide_border=true)](https://github.com/vishnu-vikas-5)  
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu-vikas-5&layout=compact&theme=light&hide_border=true)](https://github.com/vishnu-vikas-5)
+<div align="center">
+  <h3>🛠️ Technical Arsenal</h3>
+</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Ruby-1E1B4B?style=flat-square&logo=ruby&logoColor=06B6D4" alt="Ruby" />
+  <img src="https://img.shields.io/badge/Python-1E1B4B?style=flat-square&logo=python&logoColor=06B6D4" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-1E1B4B?style=flat-square&logo=openjdk&logoColor=06B6D4" alt="Java" />
+  <img src="https://img.shields.io/badge/C%2B%2B-1E1B4B?style=flat-square&logo=c%2B%2B&logoColor=06B6D4" alt="C++" />
+  <img src="https://img.shields.io/badge/C-1E1B4B?style=flat-square&logo=c&logoColor=06B6D4" alt="C" />
+  <img src="https://img.shields.io/badge/Haskell-1E1B4B?style=flat-square&logo=haskell&logoColor=06B6D4" alt="Haskell" />
+</p>

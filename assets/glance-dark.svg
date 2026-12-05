@@ -31,7 +31,7 @@
 
   <text x="28" y="154" class="big-num" fill="#F0F6FC">6</text>
   <text x="28" y="172" class="stat-lbl" fill="#8B949E">Followers</text>
-  <text x="150" y="154" class="big-num" fill="#F0F6FC">80</text>
+  <text x="150" y="154" class="big-num" fill="#F0F6FC">81</text>
   <text x="150" y="172" class="stat-lbl" fill="#8B949E">Contributions, 12 mo</text>
 
   <text x="28" y="220" class="foot" fill="#8B949E">Streak <tspan class="foot-b" fill="#F0F6FC">1d</tspan> &#183; longest <tspan class="foot-b" fill="#F0F6FC">3d</tspan></text>
@@ -67,9 +67,9 @@
   <!-- Column 3: Languages -->
   <text x="582" y="38" class="col-hdr" fill="#6E7681">LANGUAGES, BY REPOSITORY</text>
   <g clip-path="url(#langBarClip)">
-    <rect x="582.0" y="66.0" width="121.3" height="7.0" fill="#DA5B0B"/><rect x="703.3" y="66.0" width="60.6" height="7.0" fill="#3178C6"/><rect x="763.9" y="66.0" width="29.1" height="7.0" fill="#E34C26"/><rect x="793.0" y="66.0" width="12.1" height="7.0" fill="#3572A5"/><rect x="805.1" y="66.0" width="4.9" height="7.0" fill="#F1E05A"/>
+    <rect x="582.0" y="66.0" width="95.4" height="7.0" fill="#DA5B0B"/><rect x="677.4" y="66.0" width="74.2" height="7.0" fill="#3178C6"/><rect x="751.7" y="66.0" width="26.5" height="7.0" fill="#E34C26"/><rect x="778.2" y="66.0" width="15.9" height="7.0" fill="#3572A5"/><rect x="794.1" y="66.0" width="15.9" height="7.0" fill="#F1E05A"/>
   </g>
-  <circle cx="587" cy="98" r="3.6" fill="#DA5B0B"/><text x="600" y="102" class="lang-name" fill="#F0F6FC">Jupyter Notebook</text><text x="810" y="102" text-anchor="end" class="lang-pct" fill="#8B949E">50%</text><circle cx="587" cy="121" r="3.6" fill="#3178C6"/><text x="600" y="125" class="lang-name" fill="#F0F6FC">TypeScript</text><text x="810" y="125" text-anchor="end" class="lang-pct" fill="#8B949E">25%</text><circle cx="587" cy="144" r="3.6" fill="#E34C26"/><text x="600" y="148" class="lang-name" fill="#F0F6FC">HTML</text><text x="810" y="148" text-anchor="end" class="lang-pct" fill="#8B949E">12%</text><circle cx="587" cy="167" r="3.6" fill="#3572A5"/><text x="600" y="171" class="lang-name" fill="#F0F6FC">Python</text><text x="810" y="171" text-anchor="end" class="lang-pct" fill="#8B949E">5%</text><circle cx="587" cy="190" r="3.6" fill="#F1E05A"/><text x="600" y="194" class="lang-name" fill="#F0F6FC">JavaScript</text><text x="810" y="194" text-anchor="end" class="lang-pct" fill="#8B949E">2%</text>
+  <circle cx="587" cy="98" r="3.6" fill="#DA5B0B"/><text x="600" y="102" class="lang-name" fill="#F0F6FC">Jupyter Notebook</text><text x="810" y="102" text-anchor="end" class="lang-pct" fill="#8B949E">36%</text><circle cx="587" cy="121" r="3.6" fill="#3178C6"/><text x="600" y="125" class="lang-name" fill="#F0F6FC">TypeScript</text><text x="810" y="125" text-anchor="end" class="lang-pct" fill="#8B949E">28%</text><circle cx="587" cy="144" r="3.6" fill="#E34C26"/><text x="600" y="148" class="lang-name" fill="#F0F6FC">HTML</text><text x="810" y="148" text-anchor="end" class="lang-pct" fill="#8B949E">10%</text><circle cx="587" cy="167" r="3.6" fill="#3572A5"/><text x="600" y="171" class="lang-name" fill="#F0F6FC">Python</text><text x="810" y="171" text-anchor="end" class="lang-pct" fill="#8B949E">6%</text><circle cx="587" cy="190" r="3.6" fill="#F1E05A"/><text x="600" y="194" class="lang-name" fill="#F0F6FC">JavaScript</text><text x="810" y="194" text-anchor="end" class="lang-pct" fill="#8B949E">6%</text>
 
-  <text x="810" y="232" text-anchor="end" class="updated" fill="#6E7681">updated 2026-12-05 13:28 UTC &#183; GitHub Actions</text>
+  <text x="810" y="232" text-anchor="end" class="updated" fill="#6E7681">updated 2026-12-05 13:31 UTC &#183; GitHub Actions</text>
 </svg>

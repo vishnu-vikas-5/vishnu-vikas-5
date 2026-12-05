@@ -1,12 +1,87 @@
-# Vishnu Vikas R N
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Vishnu Vikas R N — Software, AI & Systems Developer" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
-[![Computer Science Focus Areas](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=17&duration=3500&pause=1000&color=24292F&vCenter=true&width=680&height=34&lines=Computer+Science+Student;Software+Engineering+%26+Algorithms;AI+%26+Machine+Learning+%7C+Quantum+Computing;Distributed+%26+Embedded+Systems)](https://github.com/vishnu-vikas-5)
+<p>
+  <a href="https://www.linkedin.com/in/vishnu-vikas/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg" />
+      <img alt="LinkedIn: linkedin.com/in/vishnu-vikas" src="./assets/link-linkedin-dark.svg" width="204" />
+    </picture>
+  </a>
+  <a href="https://github.com/vishnu-vikas-5">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-github-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-github-light.svg" />
+      <img alt="GitHub: github.com/vishnu-vikas-5" src="./assets/link-github-dark.svg" width="204" />
+    </picture>
+  </a>
+  <a href="https://leetcode.com/u/Vishnu_Vikas/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-leetcode-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-leetcode-light.svg" />
+      <img alt="LeetCode: leetcode.com/u/Vishnu_Vikas" src="./assets/link-leetcode-dark.svg" width="204" />
+    </picture>
+  </a>
+  <a href="mailto:dvp.vishnuvikas@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg" />
+      <img alt="Email: dvp.vishnuvikas@gmail.com" src="./assets/link-email-dark.svg" width="204" />
+    </picture>
+  </a>
+</p>
 
-I am a Computer Science student focused on designing reliable software systems across the stack—from algorithmic problem-solving and multi-agent AI workflows to peer-to-peer networking, distributed computing, and IoT hardware integration. My core interests span **Software Engineering**, **Data Structures and Algorithms**, **Artificial Intelligence and Machine Learning**, **Quantum Computing**, **Distributed Systems**, and **Embedded Systems and IoT**.
+Computer Science student focused on **Software Engineering**, **Data Structures and Algorithms**, **Artificial Intelligence and Machine Learning**, **Quantum Computing**, **Distributed Systems**, and **Embedded Systems and IoT**. I build end-to-end software across multi-agent AI pipelines, quantum optimization, peer-to-peer networking, and microcontroller hardware.
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/status-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/status-light.svg" />
+  <img alt="Building software systems across AI, quantum optimization, distributed computing, and embedded IoT." src="./assets/status-dark.svg" width="100%" />
+</picture>
 
-## Technical Skills
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-glance-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-glance-light.svg" />
+  <img alt="At a glance" src="./assets/divider-glance-dark.svg" width="100%" />
+</picture>
+
+<a href="https://github.com/vishnu-vikas-5">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/glance-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/glance-light.svg" />
+    <img alt="GitHub, LeetCode, and Languages at a glance" src="./assets/glance-dark.svg" width="100%" />
+  </picture>
+</a>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-heatmap-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-heatmap-light.svg" />
+  <img alt="Submission heatmap" src="./assets/divider-heatmap-dark.svg" width="100%" />
+</picture>
+
+<a href="https://leetcode.com/u/Vishnu_Vikas/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Vishnu_Vikas?theme=dark&font=Inter&ext=heatmap&border=0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/Vishnu_Vikas?theme=light&font=Inter&ext=heatmap&border=0" />
+    <img alt="Vishnu_Vikas LeetCode Stats & Submission Heatmap" src="https://leetcard.jacoblin.cool/Vishnu_Vikas?theme=dark&font=Inter&ext=heatmap&border=0" />
+  </picture>
+</a>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-skills-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-skills-light.svg" />
+  <img alt="Technical stack" src="./assets/divider-skills-dark.svg" width="100%" />
+</picture>
 
 **Programming**  
 ![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=white)
@@ -33,60 +108,30 @@ I am a Computer Science student focused on designing reliable software systems a
 ![ESP32](https://img.shields.io/badge/ESP32-24292F?style=flat-square&logo=espressif&logoColor=white)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-24292F?style=flat-square)
 
----
+<br />
 
-## Featured Projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-projects-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-projects-light.svg" />
+  <img alt="Featured projects" src="./assets/divider-projects-dark.svg" width="100%" />
+</picture>
 
-### 1. Quantum Portfolio Optimization
+### 1. [Quantum Portfolio Optimization](https://github.com/vishnu-vikas-5/quantum-opt)
 Formulates financial portfolio selection as a combinatorial optimization problem balancing expected return against portfolio risk.
 - Models asset selection and risk-return trade-offs using Quantum Computing principles and the Quantum Approximate Optimization Algorithm (QAOA).
 - **Focus:** `Quantum Computing` · `QAOA` · `Risk-Return Optimization`
-<!-- TODO: Replace REPLACE_WITH_REPO_SLUG with your Quantum Portfolio Optimization repository slug -->
-- **Repository:** [View Project](https://github.com/vishnu-vikas-5/REPLACE_WITH_REPO_SLUG)
 
-### 2. AI-Powered Content Transformation Platform
+### 2. [AI-Powered Content Transformation Platform](https://github.com/vishnu-vikas-5/TransformAI)
 A multi-agent Generative AI pipeline for evidence-linked content intelligence and automated multi-format publishing.
 - Coordinates specialized agents to extract, verify, and ground insights against source evidence before transforming content into multiple communication formats.
 - **Focus:** `Generative AI` · `Multi-Agent Systems` · `Evidence-Linked Content Intelligence`
-<!-- TODO: Replace REPLACE_WITH_REPO_SLUG with your AI-Powered Content Transformation Platform repository slug -->
-- **Repository:** [View Project](https://github.com/vishnu-vikas-5/REPLACE_WITH_REPO_SLUG)
 
-### 3. Wavelink
+### 3. [WaveLink](https://github.com/vishnu-vikas-5/WaveLink)
 A cross-platform local Wi-Fi file transfer application built around peer-to-peer communication and a zero-cloud architecture.
 - Enables direct device-to-device file transfer between macOS and Android over local networks without external cloud storage or third-party servers.
 - **Focus:** `macOS & Android` · `Peer-to-Peer Networking` · `Zero-Cloud Architecture`
-<!-- TODO: Replace REPLACE_WITH_REPO_SLUG with your Wavelink repository slug -->
-- **Repository:** [View Project](https://github.com/vishnu-vikas-5/REPLACE_WITH_REPO_SLUG)
 
-### 4. Smart Medicine Reminder System
+### 4. [Smart Medicine Reminder System](https://github.com/vishnu-vikas-5/SmartMed)
 An end-to-end IoT healthcare assistant integrating embedded hardware, sensors, cloud state synchronization, and a mobile interface.
 - Connects ESP32 microcontroller sensor monitoring with Firebase and a Flutter client to manage schedules and track medication adherence.
 - **Focus:** `Flutter` · `Firebase` · `ESP32` · `IoT & Sensor Integration`
-<!-- TODO: Replace REPLACE_WITH_REPO_SLUG with your Smart Medicine Reminder System repository slug -->
-- **Repository:** [View Project](https://github.com/vishnu-vikas-5/REPLACE_WITH_REPO_SLUG)
-
----
-
-## Problem Solving (LeetCode)
-
-[![LeetCode Profile](https://img.shields.io/badge/LeetCode-Vishnu__Vikas-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Vishnu_Vikas/)
-
-[![Vishnu_Vikas LeetCode Stats & Submission Heatmap](https://leetcard.jacoblin.cool/Vishnu_Vikas?theme=light&font=Inter&ext=heatmap&border=0)](https://leetcode.com/u/Vishnu_Vikas/)
-
----
-
-## GitHub Statistics
-
-[![Vishnu Vikas GitHub Stats](https://github-stats-extended.vercel.app/api?username=vishnu-vikas-5&show_icons=true&theme=graywhite&hide_border=true)](https://github.com/vishnu-vikas-5)
-[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=vishnu-vikas-5&layout=compact&theme=graywhite&hide_border=true)](https://github.com/vishnu-vikas-5)
-
-[![GitHub Contribution Streak](https://streak-stats.demolab.com?user=vishnu-vikas-5&theme=default&hide_border=true)](https://github.com/vishnu-vikas-5)
-
----
-
-## Contact
-
-[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/vishnu-vikas-5)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/vishnu-vikas/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Vishnu_Vikas/)
-[![Email](https://img.shields.io/badge/Email-24292F?style=flat-square&logo=gmail&logoColor=white)](mailto:dvp.vishnuvikas@gmail.com)

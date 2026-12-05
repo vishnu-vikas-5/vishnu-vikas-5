@@ -1,0 +1,10 @@
+<svg width="204" height="66" viewBox="0 0 204 66" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LINKEDIN: linkedin.com/in/vishnu-vikas">
+  <style>
+    .lbl { font: 600 9.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; letter-spacing: 0.08em; }
+    .val { font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="203" height="65" rx="10" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="14" y="25" class="lbl" fill="#64748B">LINKEDIN</text>
+  <text x="14" y="46" class="val" fill="#0F172A">linkedin.com/in/vishnu-vikas</text>
+  <path d="M180 26L188 18M188 18H182M188 18V24" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

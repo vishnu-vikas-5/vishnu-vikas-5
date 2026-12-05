@@ -1,0 +1,75 @@
+<svg width="840" height="252" viewBox="0 0 840 252" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub, LeetCode, and Top Languages at a glance">
+  <style>
+    .col-hdr { font: 600 10px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; letter-spacing: 0.09em; }
+    .big-num { font: 700 28px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; letter-spacing: -0.02em; }
+    .ring-num { font: 700 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; letter-spacing: -0.02em; }
+    .stat-lbl { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .foot { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .foot-b { font: 600 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .lc-num { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .lc-lbl { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .lang-name { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .lang-pct { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .updated { font: 400 10px -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+  </style>
+  <defs>
+    <clipPath id="langBarClip">
+      <rect x="582.0" y="66.0" width="228.0" height="7.0" rx="3.5"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="251" rx="12" fill="#0D1117" stroke="#30363D"/>
+  <line x1="274" y1="26" x2="274" y2="226" stroke="#21262D" stroke-width="1"/>
+  <line x1="554" y1="26" x2="554" y2="226" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Column 1: GitHub -->
+  <text x="28" y="38" class="col-hdr" fill="#6E7681">GITHUB</text>
+  <text x="28" y="84" class="big-num" fill="#F0F6FC">18</text>
+  <text x="28" y="102" class="stat-lbl" fill="#8B949E">Repositories</text>
+  <text x="150" y="84" class="big-num" fill="#F0F6FC">0</text>
+  <text x="150" y="102" class="stat-lbl" fill="#8B949E">Stars</text>
+
+  <text x="28" y="154" class="big-num" fill="#F0F6FC">6</text>
+  <text x="28" y="172" class="stat-lbl" fill="#8B949E">Followers</text>
+  <text x="150" y="154" class="big-num" fill="#F0F6FC">80</text>
+  <text x="150" y="172" class="stat-lbl" fill="#8B949E">Contributions, 12 mo</text>
+
+  <text x="28" y="220" class="foot" fill="#8B949E">Streak <tspan class="foot-b" fill="#F0F6FC">1d</tspan> &#183; longest <tspan class="foot-b" fill="#F0F6FC">3d</tspan></text>
+
+  <!-- Column 2: LeetCode -->
+  <text x="302" y="38" class="col-hdr" fill="#6E7681">LEETCODE</text>
+  <circle cx="358" cy="128" r="44.0" stroke="#21262D" stroke-width="7"/>
+  <circle cx="358" cy="128" r="44.0" stroke="#3B82F6" stroke-width="7" stroke-linecap="round"
+    stroke-dasharray="276.46" stroke-dashoffset="101.74"
+    transform="rotate(-90 358 128)">
+    <animate attributeName="stroke-dashoffset" from="276.46" to="101.74" begin="0.05s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+  </circle>
+  <circle cx="408" cy="108" r="2.6" fill="#60A5FA">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="358" y="131" text-anchor="middle" class="ring-num" fill="#F0F6FC">316</text>
+  <text x="358" y="147" text-anchor="middle" class="stat-lbl" fill="#8B949E">solved</text>
+
+  <circle cx="430" cy="103" r="3.2" fill="#60A5FA"/>
+  <text x="441" y="107" class="lc-num" fill="#F0F6FC">210</text>
+  <text x="476" y="107" class="lc-lbl" fill="#8B949E">Easy</text>
+
+  <circle cx="430" cy="127" r="3.2" fill="#3B82F6"/>
+  <text x="441" y="131" class="lc-num" fill="#F0F6FC">98</text>
+  <text x="476" y="131" class="lc-lbl" fill="#8B949E">Medium</text>
+
+  <circle cx="430" cy="151" r="3.2" fill="#93C5FD"/>
+  <text x="441" y="155" class="lc-num" fill="#F0F6FC">8</text>
+  <text x="476" y="155" class="lc-lbl" fill="#8B949E">Hard</text>
+
+  <text x="302" y="220" class="foot" fill="#8B949E">Streak <tspan class="foot-b" fill="#F0F6FC">1d</tspan> &#183; <tspan class="foot-b" fill="#F0F6FC">78</tspan> active days</text>
+
+  <!-- Column 3: Languages -->
+  <text x="582" y="38" class="col-hdr" fill="#6E7681">LANGUAGES, BY REPOSITORY</text>
+  <g clip-path="url(#langBarClip)">
+    <rect x="582.0" y="66.0" width="121.3" height="7.0" fill="#DA5B0B"/><rect x="703.3" y="66.0" width="60.6" height="7.0" fill="#3178C6"/><rect x="763.9" y="66.0" width="29.1" height="7.0" fill="#E34C26"/><rect x="793.0" y="66.0" width="12.1" height="7.0" fill="#3572A5"/><rect x="805.1" y="66.0" width="4.9" height="7.0" fill="#F1E05A"/>
+  </g>
+  <circle cx="587" cy="98" r="3.6" fill="#DA5B0B"/><text x="600" y="102" class="lang-name" fill="#F0F6FC">Jupyter Notebook</text><text x="810" y="102" text-anchor="end" class="lang-pct" fill="#8B949E">50%</text><circle cx="587" cy="121" r="3.6" fill="#3178C6"/><text x="600" y="125" class="lang-name" fill="#F0F6FC">TypeScript</text><text x="810" y="125" text-anchor="end" class="lang-pct" fill="#8B949E">25%</text><circle cx="587" cy="144" r="3.6" fill="#E34C26"/><text x="600" y="148" class="lang-name" fill="#F0F6FC">HTML</text><text x="810" y="148" text-anchor="end" class="lang-pct" fill="#8B949E">12%</text><circle cx="587" cy="167" r="3.6" fill="#3572A5"/><text x="600" y="171" class="lang-name" fill="#F0F6FC">Python</text><text x="810" y="171" text-anchor="end" class="lang-pct" fill="#8B949E">5%</text><circle cx="587" cy="190" r="3.6" fill="#F1E05A"/><text x="600" y="194" class="lang-name" fill="#F0F6FC">JavaScript</text><text x="810" y="194" text-anchor="end" class="lang-pct" fill="#8B949E">2%</text>
+
+  <text x="810" y="232" text-anchor="end" class="updated" fill="#6E7681">updated 2026-12-05 13:28 UTC &#183; GitHub Actions</text>
+</svg>

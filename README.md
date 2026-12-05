@@ -62,22 +62,6 @@ Computer Science student focused on **Software Engineering**, **Data Structures 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-heatmap-neon-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-heatmap-neon-light.svg" />
-  <img alt="Submission heatmap" src="./assets/divider-heatmap-neon-dark.svg" width="100%" />
-</picture>
-
-<a href="https://leetcode.com/u/Vishnu_Vikas/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Vishnu_Vikas?theme=dark&font=Inter&ext=heatmap&border=0" />
-    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/Vishnu_Vikas?theme=light&font=Inter&ext=heatmap&border=0" />
-    <img alt="Vishnu_Vikas LeetCode Stats & Submission Heatmap" src="https://leetcard.jacoblin.cool/Vishnu_Vikas?theme=dark&font=Inter&ext=heatmap&border=0" />
-  </picture>
-</a>
-
-<br />
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-skills-neon-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-skills-neon-light.svg" />
   <img alt="Technical stack" src="./assets/divider-skills-neon-dark.svg" width="100%" />

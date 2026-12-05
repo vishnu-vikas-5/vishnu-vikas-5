@@ -609,7 +609,6 @@ def main() -> None:
     ]
     dividers = [
         ("glance", "At a glance"),
-        ("heatmap", "Submission heatmap"),
         ("skills", "Technical stack"),
         ("projects", "Featured projects"),
     ]

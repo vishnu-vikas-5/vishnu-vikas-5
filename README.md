@@ -1,6 +1,6 @@
 # Vishnu Vikas R N
 
-**Computer Science Student | Software Engineering | AI & ML | Distributed & Embedded Systems**
+[![Computer Science Focus Areas](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=17&duration=3500&pause=1000&color=24292F&vCenter=true&width=680&height=34&lines=Computer+Science+Student;Software+Engineering+%26+Algorithms;AI+%26+Machine+Learning+%7C+Quantum+Computing;Distributed+%26+Embedded+Systems)](https://github.com/vishnu-vikas-5)
 
 I am a Computer Science student focused on designing reliable software systems across the stack—from algorithmic problem-solving and multi-agent AI workflows to peer-to-peer networking, distributed computing, and IoT hardware integration. My core interests span **Software Engineering**, **Data Structures and Algorithms**, **Artificial Intelligence and Machine Learning**, **Quantum Computing**, **Distributed Systems**, and **Embedded Systems and IoT**.
 
@@ -71,16 +71,16 @@ An end-to-end IoT healthcare assistant integrating embedded hardware, sensors, c
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Vishnu__Vikas-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/Vishnu_Vikas/)
 
-[![Vishnu_Vikas LeetCode Stats & Submission Heatmap](https://leetcard.jacoblin.cool/Vishnu_Vikas?theme=light&font=Inter&ext=heatmap&border=0&animation=false)](https://leetcode.com/u/Vishnu_Vikas/)
+[![Vishnu_Vikas LeetCode Stats & Submission Heatmap](https://leetcard.jacoblin.cool/Vishnu_Vikas?theme=light&font=Inter&ext=heatmap&border=0)](https://leetcode.com/u/Vishnu_Vikas/)
 
 ---
 
 ## GitHub Statistics
 
-[![Vishnu Vikas GitHub Stats](https://github-stats-extended.vercel.app/api?username=vishnu-vikas-5&show_icons=true&theme=graywhite&hide_border=true&disable_animations=true)](https://github.com/vishnu-vikas-5)
-[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=vishnu-vikas-5&layout=compact&theme=graywhite&hide_border=true&disable_animations=true)](https://github.com/vishnu-vikas-5)
+[![Vishnu Vikas GitHub Stats](https://github-stats-extended.vercel.app/api?username=vishnu-vikas-5&show_icons=true&theme=graywhite&hide_border=true)](https://github.com/vishnu-vikas-5)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=vishnu-vikas-5&layout=compact&theme=graywhite&hide_border=true)](https://github.com/vishnu-vikas-5)
 
-[![GitHub Contribution Streak](https://streak-stats.demolab.com?user=vishnu-vikas-5&theme=default&hide_border=true&disable_animations=true)](https://github.com/vishnu-vikas-5)
+[![GitHub Contribution Streak](https://streak-stats.demolab.com?user=vishnu-vikas-5&theme=default&hide_border=true)](https://github.com/vishnu-vikas-5)
 
 ---
 

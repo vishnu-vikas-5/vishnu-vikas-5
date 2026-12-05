@@ -84,29 +84,29 @@ Computer Science student focused on **Software Engineering**, **Data Structures 
 </picture>
 
 **Programming**  
-![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-24292F?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-24292F?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-2563EB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-2563EB?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-2563EB?style=flat-square&logo=c&logoColor=white)
 
 **AI and Data Science**  
-![NumPy](https://img.shields.io/badge/NumPy-24292F?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-24292F?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-24292F?style=flat-square&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-24292F?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-0891B2?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-0891B2?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0891B2?style=flat-square&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0891B2?style=flat-square)
 
 **Development and Tools**  
-![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-24292F?style=flat-square&logo=linux&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-24292F?style=flat-square&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-24292F?style=flat-square&logo=firebase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-7C3AED?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-7C3AED?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-7C3AED?style=flat-square&logo=linux&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-7C3AED?style=flat-square&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-7C3AED?style=flat-square&logo=firebase&logoColor=white)
 
 **Emerging Technologies**  
-![Quantum Computing (QAOA, QUBO)](https://img.shields.io/badge/Quantum_Computing_(QAOA%2C_QUBO)-24292F?style=flat-square&logo=qiskit&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-24292F?style=flat-square&logo=apachehadoop&logoColor=white)
-![Java RMI](https://img.shields.io/badge/Java_RMI-24292F?style=flat-square&logo=openjdk&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-24292F?style=flat-square&logo=espressif&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative_AI-24292F?style=flat-square)
+![Quantum Computing (QAOA, QUBO)](https://img.shields.io/badge/Quantum_Computing_(QAOA%2C_QUBO)-E11D48?style=flat-square&logo=qiskit&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Hadoop-E11D48?style=flat-square&logo=apachehadoop&logoColor=white)
+![Java RMI](https://img.shields.io/badge/Java_RMI-E11D48?style=flat-square&logo=openjdk&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E11D48?style=flat-square&logo=espressif&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-E11D48?style=flat-square)
 
 <br />
 

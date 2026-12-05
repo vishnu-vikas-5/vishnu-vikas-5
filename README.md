@@ -1,36 +1,36 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Vishnu Vikas R N — Software, AI & Systems Developer" src="./assets/hero-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-waves-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-waves-light.svg" />
+  <img alt="Vishnu Vikas R N — Software, AI & Systems Developer" src="./assets/hero-waves-dark.svg" width="100%" />
 </picture>
 
 <p>
   <a href="https://www.linkedin.com/in/vishnu-vikas/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg" />
-      <img alt="LinkedIn: linkedin.com/in/vishnu-vikas" src="./assets/link-linkedin-dark.svg" width="204" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-neon-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-neon-light.svg" />
+      <img alt="LinkedIn: linkedin.com/in/vishnu-vikas" src="./assets/link-linkedin-neon-dark.svg" width="204" />
     </picture>
   </a>
   <a href="https://github.com/vishnu-vikas-5">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-github-light.svg" />
-      <img alt="GitHub: github.com/vishnu-vikas-5" src="./assets/link-github-dark.svg" width="204" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-github-neon-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-github-neon-light.svg" />
+      <img alt="GitHub: github.com/vishnu-vikas-5" src="./assets/link-github-neon-dark.svg" width="204" />
     </picture>
   </a>
   <a href="https://leetcode.com/u/Vishnu_Vikas/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-leetcode-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-leetcode-light.svg" />
-      <img alt="LeetCode: leetcode.com/u/Vishnu_Vikas" src="./assets/link-leetcode-dark.svg" width="204" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-leetcode-neon-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-leetcode-neon-light.svg" />
+      <img alt="LeetCode: leetcode.com/u/Vishnu_Vikas" src="./assets/link-leetcode-neon-dark.svg" width="204" />
     </picture>
   </a>
   <a href="mailto:dvp.vishnuvikas@gmail.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg" />
-      <img alt="Email: dvp.vishnuvikas@gmail.com" src="./assets/link-email-dark.svg" width="204" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-neon-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/link-email-neon-light.svg" />
+      <img alt="Email: dvp.vishnuvikas@gmail.com" src="./assets/link-email-neon-dark.svg" width="204" />
     </picture>
   </a>
 </p>
@@ -38,33 +38,33 @@
 Computer Science student focused on **Software Engineering**, **Data Structures and Algorithms**, **Artificial Intelligence and Machine Learning**, **Quantum Computing**, **Distributed Systems**, and **Embedded Systems and IoT**. I build end-to-end software across multi-agent AI pipelines, quantum optimization, peer-to-peer networking, and microcontroller hardware.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/status-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/status-light.svg" />
-  <img alt="Building software systems across AI, quantum optimization, distributed computing, and embedded IoT." src="./assets/status-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/status-neon-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/status-neon-light.svg" />
+  <img alt="Building software systems across AI, quantum optimization, distributed computing, and embedded IoT." src="./assets/status-neon-dark.svg" width="100%" />
 </picture>
 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-glance-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-glance-light.svg" />
-  <img alt="At a glance" src="./assets/divider-glance-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-glance-neon-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-glance-neon-light.svg" />
+  <img alt="At a glance" src="./assets/divider-glance-neon-dark.svg" width="100%" />
 </picture>
 
 <a href="https://github.com/vishnu-vikas-5">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/glance-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/glance-light.svg" />
-    <img alt="GitHub, LeetCode, and Languages at a glance" src="./assets/glance-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/glance-neon-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/glance-neon-light.svg" />
+    <img alt="GitHub, LeetCode, and Languages at a glance" src="./assets/glance-neon-dark.svg" width="100%" />
   </picture>
 </a>
 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-heatmap-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-heatmap-light.svg" />
-  <img alt="Submission heatmap" src="./assets/divider-heatmap-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-heatmap-neon-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-heatmap-neon-light.svg" />
+  <img alt="Submission heatmap" src="./assets/divider-heatmap-neon-dark.svg" width="100%" />
 </picture>
 
 <a href="https://leetcode.com/u/Vishnu_Vikas/">
@@ -78,9 +78,9 @@ Computer Science student focused on **Software Engineering**, **Data Structures 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-skills-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-skills-light.svg" />
-  <img alt="Technical stack" src="./assets/divider-skills-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-skills-neon-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-skills-neon-light.svg" />
+  <img alt="Technical stack" src="./assets/divider-skills-neon-dark.svg" width="100%" />
 </picture>
 
 **Programming**  
@@ -111,9 +111,9 @@ Computer Science student focused on **Software Engineering**, **Data Structures 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-projects-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-projects-light.svg" />
-  <img alt="Featured projects" src="./assets/divider-projects-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-projects-neon-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-projects-neon-light.svg" />
+  <img alt="Featured projects" src="./assets/divider-projects-neon-dark.svg" width="100%" />
 </picture>
 
 ### 1. [Quantum Portfolio Optimization](https://github.com/vishnu-vikas-5/quantum-opt)

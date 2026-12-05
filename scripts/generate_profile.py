@@ -615,23 +615,23 @@ def main() -> None:
     ]
 
     for theme_name in ("dark", "light"):
-        (ASSETS_DIR / f"hero-{theme_name}.svg").write_text(render_hero_svg(theme_name), encoding="utf-8")
-        (ASSETS_DIR / f"status-{theme_name}.svg").write_text(
+        (ASSETS_DIR / f"hero-waves-{theme_name}.svg").write_text(render_hero_svg(theme_name), encoding="utf-8")
+        (ASSETS_DIR / f"status-neon-{theme_name}.svg").write_text(
             render_status_svg(
                 theme_name,
                 "Building software systems across AI, quantum optimization, distributed computing, and embedded IoT.",
             ),
             encoding="utf-8",
         )
-        (ASSETS_DIR / f"glance-{theme_name}.svg").write_text(
+        (ASSETS_DIR / f"glance-neon-{theme_name}.svg").write_text(
             render_glance_svg(theme_name, gh, lc, updated_str), encoding="utf-8"
         )
         for slug, label, value, accent_key in links:
-            (ASSETS_DIR / f"link-{slug}-{theme_name}.svg").write_text(
+            (ASSETS_DIR / f"link-{slug}-neon-{theme_name}.svg").write_text(
                 render_link_card_svg(theme_name, label, value, accent_key=accent_key), encoding="utf-8"
             )
         for slug, title in dividers:
-            (ASSETS_DIR / f"divider-{slug}-{theme_name}.svg").write_text(
+            (ASSETS_DIR / f"divider-{slug}-neon-{theme_name}.svg").write_text(
                 render_divider_svg(theme_name, title), encoding="utf-8"
             )
 

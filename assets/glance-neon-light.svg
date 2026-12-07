@@ -36,7 +36,7 @@
 
   <text x="28" y="154" class="big-num" fill="#0F172A">6</text>
   <text x="28" y="172" class="stat-lbl" fill="#475569">Followers</text>
-  <text x="150" y="154" class="big-num" fill="#0F172A">84</text>
+  <text x="150" y="154" class="big-num" fill="#0F172A">86</text>
   <text x="150" y="172" class="stat-lbl" fill="#475569">Contributions, 12 mo</text>
 
   <text x="28" y="220" class="foot" fill="#475569">Streak <tspan class="foot-b" fill="#0F172A">1d</tspan> &#183; longest <tspan class="foot-b" fill="#0F172A">3d</tspan></text>
@@ -76,5 +76,5 @@
   </g>
   <circle cx="587" cy="98" r="3.6" fill="#DA5B0B"/><text x="600" y="102" class="lang-name" fill="#0F172A">Jupyter Notebook</text><text x="810" y="102" text-anchor="end" class="lang-pct" fill="#475569">36%</text><circle cx="587" cy="121" r="3.6" fill="#3178C6"/><text x="600" y="125" class="lang-name" fill="#0F172A">TypeScript</text><text x="810" y="125" text-anchor="end" class="lang-pct" fill="#475569">28%</text><circle cx="587" cy="144" r="3.6" fill="#E34C26"/><text x="600" y="148" class="lang-name" fill="#0F172A">HTML</text><text x="810" y="148" text-anchor="end" class="lang-pct" fill="#475569">10%</text><circle cx="587" cy="167" r="3.6" fill="#3572A5"/><text x="600" y="171" class="lang-name" fill="#0F172A">Python</text><text x="810" y="171" text-anchor="end" class="lang-pct" fill="#475569">7%</text><circle cx="587" cy="190" r="3.6" fill="#F1E05A"/><text x="600" y="194" class="lang-name" fill="#0F172A">JavaScript</text><text x="810" y="194" text-anchor="end" class="lang-pct" fill="#475569">6%</text>
 
-  <text x="810" y="232" text-anchor="end" class="updated" fill="#64748B">updated 2026-12-06 04:54 UTC &#183; GitHub Actions</text>
+  <text x="810" y="232" text-anchor="end" class="updated" fill="#64748B">updated 2026-12-07 05:15 UTC &#183; GitHub Actions</text>
 </svg>

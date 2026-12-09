@@ -39,7 +39,7 @@
   <text x="150" y="154" class="big-num" fill="#F0F6FC">88</text>
   <text x="150" y="172" class="stat-lbl" fill="#8B949E">Contributions, 12 mo</text>
 
-  <text x="28" y="220" class="foot" fill="#8B949E">Streak <tspan class="foot-b" fill="#F0F6FC">1d</tspan> &#183; longest <tspan class="foot-b" fill="#F0F6FC">3d</tspan></text>
+  <text x="28" y="220" class="foot" fill="#8B949E">Streak <tspan class="foot-b" fill="#F0F6FC">0d</tspan> &#183; longest <tspan class="foot-b" fill="#F0F6FC">3d</tspan></text>
 
   <!-- Column 2: LeetCode -->
   <text x="302" y="38" class="col-hdr" fill="#6E7681">LEETCODE</text>
@@ -76,5 +76,5 @@
   </g>
   <circle cx="587" cy="98" r="3.6" fill="#DA5B0B"/><text x="600" y="102" class="lang-name" fill="#F0F6FC">Jupyter Notebook</text><text x="810" y="102" text-anchor="end" class="lang-pct" fill="#8B949E">36%</text><circle cx="587" cy="121" r="3.6" fill="#3178C6"/><text x="600" y="125" class="lang-name" fill="#F0F6FC">TypeScript</text><text x="810" y="125" text-anchor="end" class="lang-pct" fill="#8B949E">28%</text><circle cx="587" cy="144" r="3.6" fill="#E34C26"/><text x="600" y="148" class="lang-name" fill="#F0F6FC">HTML</text><text x="810" y="148" text-anchor="end" class="lang-pct" fill="#8B949E">10%</text><circle cx="587" cy="167" r="3.6" fill="#3572A5"/><text x="600" y="171" class="lang-name" fill="#F0F6FC">Python</text><text x="810" y="171" text-anchor="end" class="lang-pct" fill="#8B949E">7%</text><circle cx="587" cy="190" r="3.6" fill="#F1E05A"/><text x="600" y="194" class="lang-name" fill="#F0F6FC">JavaScript</text><text x="810" y="194" text-anchor="end" class="lang-pct" fill="#8B949E">6%</text>
 
-  <text x="810" y="232" text-anchor="end" class="updated" fill="#6E7681">updated 2026-12-08 09:02 UTC &#183; GitHub Actions</text>
+  <text x="810" y="232" text-anchor="end" class="updated" fill="#6E7681">updated 2026-12-09 08:37 UTC &#183; GitHub Actions</text>
 </svg>

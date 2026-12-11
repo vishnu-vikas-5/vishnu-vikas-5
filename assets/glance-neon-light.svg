@@ -36,27 +36,27 @@
 
   <text x="28" y="154" class="big-num" fill="#0F172A">7</text>
   <text x="28" y="172" class="stat-lbl" fill="#475569">Followers</text>
-  <text x="150" y="154" class="big-num" fill="#0F172A">90</text>
+  <text x="150" y="154" class="big-num" fill="#0F172A">77</text>
   <text x="150" y="172" class="stat-lbl" fill="#475569">Contributions, 12 mo</text>
 
-  <text x="28" y="220" class="foot" fill="#475569">Streak <tspan class="foot-b" fill="#0F172A">1d</tspan> &#183; longest <tspan class="foot-b" fill="#0F172A">3d</tspan></text>
+  <text x="28" y="220" class="foot" fill="#475569">Streak <tspan class="foot-b" fill="#0F172A">0d</tspan> &#183; longest <tspan class="foot-b" fill="#0F172A">3d</tspan></text>
 
   <!-- Column 2: LeetCode -->
   <text x="302" y="38" class="col-hdr" fill="#64748B">LEETCODE</text>
   <circle cx="358" cy="128" r="44.0" stroke="#E2E8F0" stroke-width="7"/>
   <circle cx="358" cy="128" r="44.0" stroke="url(#ringNeonGrad)" stroke-width="7" stroke-linecap="round"
-    stroke-dasharray="276.46" stroke-dashoffset="101.74"
+    stroke-dasharray="276.46" stroke-dashoffset="100.63"
     transform="rotate(-90 358 128)">
-    <animate attributeName="stroke-dashoffset" from="276.46" to="101.74" begin="0.05s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+    <animate attributeName="stroke-dashoffset" from="276.46" to="100.63" begin="0.05s" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
   </circle>
   <circle cx="408" cy="108" r="2.8" fill="#E11D48">
     <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
   </circle>
-  <text x="358" y="131" text-anchor="middle" class="ring-num" fill="#0F172A">316</text>
+  <text x="358" y="131" text-anchor="middle" class="ring-num" fill="#0F172A">318</text>
   <text x="358" y="147" text-anchor="middle" class="stat-lbl" fill="#475569">solved</text>
 
   <circle cx="430" cy="103" r="3.2" fill="#0891B2"/>
-  <text x="441" y="107" class="lc-num" fill="#0F172A">210</text>
+  <text x="441" y="107" class="lc-num" fill="#0F172A">212</text>
   <text x="476" y="107" class="lc-lbl" fill="#475569">Easy</text>
 
   <circle cx="430" cy="127" r="3.2" fill="#7C3AED"/>
@@ -67,7 +67,7 @@
   <text x="441" y="155" class="lc-num" fill="#0F172A">8</text>
   <text x="476" y="155" class="lc-lbl" fill="#475569">Hard</text>
 
-  <text x="302" y="220" class="foot" fill="#475569">Streak <tspan class="foot-b" fill="#0F172A">0d</tspan> &#183; <tspan class="foot-b" fill="#0F172A">78</tspan> active days</text>
+  <text x="302" y="220" class="foot" fill="#475569">Streak <tspan class="foot-b" fill="#0F172A">1d</tspan> &#183; <tspan class="foot-b" fill="#0F172A">79</tspan> active days</text>
 
   <!-- Column 3: Languages -->
   <text x="582" y="38" class="col-hdr" fill="#64748B">LANGUAGES, BY REPOSITORY</text>
@@ -76,5 +76,5 @@
   </g>
   <circle cx="587" cy="98" r="3.6" fill="#DA5B0B"/><text x="600" y="102" class="lang-name" fill="#0F172A">Jupyter Notebook</text><text x="810" y="102" text-anchor="end" class="lang-pct" fill="#475569">36%</text><circle cx="587" cy="121" r="3.6" fill="#3178C6"/><text x="600" y="125" class="lang-name" fill="#0F172A">TypeScript</text><text x="810" y="125" text-anchor="end" class="lang-pct" fill="#475569">28%</text><circle cx="587" cy="144" r="3.6" fill="#E34C26"/><text x="600" y="148" class="lang-name" fill="#0F172A">HTML</text><text x="810" y="148" text-anchor="end" class="lang-pct" fill="#475569">10%</text><circle cx="587" cy="167" r="3.6" fill="#3572A5"/><text x="600" y="171" class="lang-name" fill="#0F172A">Python</text><text x="810" y="171" text-anchor="end" class="lang-pct" fill="#475569">7%</text><circle cx="587" cy="190" r="3.6" fill="#F1E05A"/><text x="600" y="194" class="lang-name" fill="#0F172A">JavaScript</text><text x="810" y="194" text-anchor="end" class="lang-pct" fill="#475569">6%</text>
 
-  <text x="810" y="232" text-anchor="end" class="updated" fill="#64748B">updated 2026-12-10 12:05 UTC &#183; GitHub Actions</text>
+  <text x="810" y="232" text-anchor="end" class="updated" fill="#64748B">updated 2026-12-11 12:51 UTC &#183; GitHub Actions</text>
 </svg>

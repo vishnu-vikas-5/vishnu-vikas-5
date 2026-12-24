@@ -39,7 +39,7 @@
   <text x="150" y="154" class="big-num" fill="#F0F6FC">178</text>
   <text x="150" y="172" class="stat-lbl" fill="#8B949E">Contributions, 12 mo</text>
 
-  <text x="28" y="220" class="foot" fill="#8B949E">Streak <tspan class="foot-b" fill="#F0F6FC">2d</tspan> &#183; longest <tspan class="foot-b" fill="#F0F6FC">5d</tspan></text>
+  <text x="28" y="220" class="foot" fill="#8B949E">Streak <tspan class="foot-b" fill="#F0F6FC">0d</tspan> &#183; longest <tspan class="foot-b" fill="#F0F6FC">5d</tspan></text>
 
   <!-- Column 2: LeetCode -->
   <text x="302" y="38" class="col-hdr" fill="#6E7681">LEETCODE</text>
@@ -67,14 +67,14 @@
   <text x="441" y="155" class="lc-num" fill="#F0F6FC">8</text>
   <text x="476" y="155" class="lc-lbl" fill="#8B949E">Hard</text>
 
-  <text x="302" y="220" class="foot" fill="#8B949E">Streak <tspan class="foot-b" fill="#F0F6FC">1d</tspan> &#183; <tspan class="foot-b" fill="#F0F6FC">80</tspan> active days</text>
+  <text x="302" y="220" class="foot" fill="#8B949E">Streak <tspan class="foot-b" fill="#F0F6FC">0d</tspan> &#183; <tspan class="foot-b" fill="#F0F6FC">80</tspan> active days</text>
 
   <!-- Column 3: Languages -->
   <text x="582" y="38" class="col-hdr" fill="#6E7681">LANGUAGES, BY REPOSITORY</text>
   <g clip-path="url(#langBarClip)">
-    <rect x="582.0" y="66.0" width="77.0" height="7.0" fill="#3178C6"/><rect x="659.0" y="66.0" width="74.1" height="7.0" fill="#DA5B0B"/><rect x="733.1" y="66.0" width="28.5" height="7.0" fill="#F05138"/><rect x="761.6" y="66.0" width="25.6" height="7.0" fill="#E34C26"/><rect x="787.2" y="66.0" width="22.8" height="7.0" fill="#F1E05A"/>
+    <rect x="582.0" y="66.0" width="81.6" height="7.0" fill="#3178C6"/><rect x="663.6" y="66.0" width="70.4" height="7.0" fill="#DA5B0B"/><rect x="734.0" y="66.0" width="28.1" height="7.0" fill="#F05138"/><rect x="762.1" y="66.0" width="25.3" height="7.0" fill="#E34C26"/><rect x="787.5" y="66.0" width="22.5" height="7.0" fill="#F1E05A"/>
   </g>
-  <circle cx="587" cy="98" r="3.6" fill="#3178C6"/><text x="600" y="102" class="lang-name" fill="#F0F6FC">TypeScript</text><text x="810" y="102" text-anchor="end" class="lang-pct" fill="#8B949E">27%</text><circle cx="587" cy="121" r="3.6" fill="#DA5B0B"/><text x="600" y="125" class="lang-name" fill="#F0F6FC">Jupyter Notebook</text><text x="810" y="125" text-anchor="end" class="lang-pct" fill="#8B949E">26%</text><circle cx="587" cy="144" r="3.6" fill="#F05138"/><text x="600" y="148" class="lang-name" fill="#F0F6FC">Swift</text><text x="810" y="148" text-anchor="end" class="lang-pct" fill="#8B949E">10%</text><circle cx="587" cy="167" r="3.6" fill="#E34C26"/><text x="600" y="171" class="lang-name" fill="#F0F6FC">HTML</text><text x="810" y="171" text-anchor="end" class="lang-pct" fill="#8B949E">9%</text><circle cx="587" cy="190" r="3.6" fill="#F1E05A"/><text x="600" y="194" class="lang-name" fill="#F0F6FC">JavaScript</text><text x="810" y="194" text-anchor="end" class="lang-pct" fill="#8B949E">8%</text>
+  <circle cx="587" cy="98" r="3.6" fill="#3178C6"/><text x="600" y="102" class="lang-name" fill="#F0F6FC">TypeScript</text><text x="810" y="102" text-anchor="end" class="lang-pct" fill="#8B949E">29%</text><circle cx="587" cy="121" r="3.6" fill="#DA5B0B"/><text x="600" y="125" class="lang-name" fill="#F0F6FC">Jupyter Notebook</text><text x="810" y="125" text-anchor="end" class="lang-pct" fill="#8B949E">25%</text><circle cx="587" cy="144" r="3.6" fill="#F05138"/><text x="600" y="148" class="lang-name" fill="#F0F6FC">Swift</text><text x="810" y="148" text-anchor="end" class="lang-pct" fill="#8B949E">10%</text><circle cx="587" cy="167" r="3.6" fill="#E34C26"/><text x="600" y="171" class="lang-name" fill="#F0F6FC">HTML</text><text x="810" y="171" text-anchor="end" class="lang-pct" fill="#8B949E">9%</text><circle cx="587" cy="190" r="3.6" fill="#F1E05A"/><text x="600" y="194" class="lang-name" fill="#F0F6FC">JavaScript</text><text x="810" y="194" text-anchor="end" class="lang-pct" fill="#8B949E">8%</text>
 
-  <text x="810" y="232" text-anchor="end" class="updated" fill="#6E7681">updated 2026-12-23 04:03 UTC &#183; GitHub Actions</text>
+  <text x="810" y="232" text-anchor="end" class="updated" fill="#6E7681">updated 2026-12-24 04:09 UTC &#183; GitHub Actions</text>
 </svg>
